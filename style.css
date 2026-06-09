@@ -1,0 +1,58 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ff4fa3,#260835);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:rgb(255, 255, 255);
+    width:90%;
+    max-width:500px;
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 20px rgb(73, 73, 73);
+}
+
+h1{
+    color:#ff1493;
+}
+
+input{
+    width:80%;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid rgba(221, 221, 221, 0.911);
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#ff1493;
+    color:rgb(255, 255, 255);
+    margin-top:10px;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+.personagem__imagem{
+    width:220px;
+    max-width:100%;
+    margin-top:20px;
+}
+
+.personagem__nome{
+    color:#a1a0a0;
+}
+
+.personagem__filmes{
+    text-align:left;
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "nome": "Draculaura",
+    "imagem": "images/imagens_1.png",
+    "filmes": [
+      "Monster High: O Filme",
+      "Monster High 2",
+      "Welcome to Monster High"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Clawdeen Wolf",
+    "imagem": "images/imagens_3.png",
+    "filmes": [
+      "Monster High: O Filme",
+      "Monster High 2",
+      "Ghouls Rule"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Frankie Stein",
+    "imagem": "images/imagens_2.png",
+    "filmes": [
+      "Welcome to Monster High",
+      "Monster High: O Filme",
+      "Monster High 2"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Lagoona Blue",
+    "imagem": "images/imagens_6.png",
+    "filmes": [
+      "Monster High: O Filme",
+      "Monster High 2",
+      "Welcome to Monster High"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Cleo de Nile",
+    "imagem": "images/imagens_4.png",
+    "filmes": [
+      "Monster High: O Filme",
+      "Monster High 2",
+      "Boo York, Boo York"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Deuce Gorgon",
+    "imagem": "images/imagens_7.png",
+    "filmes": [
+      "Monster High: O Filme",
+      "Monster High 2",
+      "Fright On!"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Abbey Bominable",
+    "imagem": "images/imagens_8.png",
+    "filmes": [
+      "Scaris: City of Frights",
+      "13 Wishes",
+      "Monster High 2"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Ghoulia Yelps",
+    "imagem": "images/imagens_5.png",
+    "filmes": [
+      "Escape from Skull Shores",
+      "Fright On!",
+      "Welcome to Monster High"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Toralei Stripe",
+    "imagem": "images/imagens_9.png",
+    "filmes": [
+      "Frights, Camera, Action!",
+      "Monster High: O Filme",
+      "Monster High 2"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Heath Burns",
+    "imagem": "images/imagens_10.png",
+    "filmes": [
+      "Fright On!",
+      "Monster High 2",
+      "Welcome to Monster High"
+    ]
+  }
+]
